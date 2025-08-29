@@ -1,0 +1,14 @@
+print("hello");
+print("hello world ");
+a=5;
+b=6;
+c=a+b;
+print(c);
+a=5;
+b=6;
+c=a+b;
+print("addition",c);
+a=5;
+b=6;
+c=a+b;
+print("addition of",a, "and",b,"=",c);

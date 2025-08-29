@@ -1,0 +1,10 @@
+a=int(input("enter your first number:"));
+b=int(input("enter your second number:"));
+add=a+b;
+sub=a-b;
+mul=a*b;
+div=a/b;
+print("addition=",add);
+print("multiply=",mul);
+print("divide=",div);
+print("subtarction=",sub);
